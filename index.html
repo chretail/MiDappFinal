@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mi dApp de Votación Confidencial</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Votación Confidencial</h1>
+        <p>Tu voto es privado gracias a la magia de FHEVM.</p>
+        <button id="connectButton">Conectar Wallet</button>
+        <p class="wallet-status">Wallet: <span id="walletAddress">No conectada</span></p>
+        <div id="votingSection" class="hidden">
+            <h3>Emitir Voto</h3>
+            <button id="voteYesButton">Votar SÍ</button>
+            <button id="voteNoButton">Votar NO</button>
+            <hr>
+            <button id="resultsButton">Ver Resultados</button>
+            <p class="results-status">
+                Resultado: <span id="voteResult">Aún no consultado</span>
+            </p>
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/ethers/6.9.0/ethers.umd.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/fhevmjs/fhevm.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

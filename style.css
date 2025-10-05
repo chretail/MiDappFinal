@@ -1,0 +1,10 @@
+body { font-family: sans-serif; background: #f0f2f5; display: flex; justify-content: center; align-items: center; height: 100vh; }
+.container { text-align: center; background: white; padding: 40px; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+button { background-color: #007bff; color: white; border: none; padding: 12px 24px; border-radius: 8px; font-size: 16px; cursor: pointer; transition: background-color 0.3s; margin: 5px; }
+button:hover { background-color: #0056b3; }
+#voteNoButton { background-color: #dc3545; }
+#voteNoButton:hover { background-color: #c82333; }
+.wallet-status, .results-status { margin-top: 20px; }
+#walletAddress, #voteResult { font-weight: bold; color: #007bff; }
+.hidden { display: none; }
+hr { margin: 20px 0; border: 1px solid #eee; }
